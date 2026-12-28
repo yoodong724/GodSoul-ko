@@ -1,13 +1,34 @@
 # GODSOUL 한글 패치
 
-[패치 다운로드 (v2026.12.06-27142683)](https://github.com/yoodong724/GodSoul-ko/releases/tag/v2026.12.06-27142683)
+[패치 다운로드 (v2026.12.29-27726599)](https://github.com/yoodong724/GodSoul-ko/releases/tag/v2026.12.29-27726599)
 
-- 적용 대상: GODSOUL 2.05 · Steam 빌드 `27142683` · Windows 11
-- 이번 변경: EA2.03~2.05 공지 번역 및 신규·변경 텍스트 반영
+GODSOUL 2.06 한글 패치
 
-## 설치 및 제거
+Steam 빌드 27726599 (App 1213300) · Windows 11
 
-1. 게임을 종료하고 기존 패치가 있다면 그 버전의 `KoreanPatch/restore.cmd`로 복구합니다. (수동 설치한 `GodSoul-Windows_0_P.pak`은 게임 폴더 밖으로 이동)
-2. `godsoul-ko-27142683.zip`을 풀어 `KoreanPatch` 폴더를 `GodSoul.exe` 옆에 둔 뒤 `install.cmd`를 실행합니다.
-3. 게임 설정에서 일본어 슬롯(`한국어`)을 선택하고 게임을 완전히 종료한 뒤 다시 실행합니다.
-4. 제거: 게임 종료 후 `KoreanPatch/restore.cmd` 실행
+저장 오류 안내와 EA2.06 공지, 카드 효과, 지도 지명, 이벤트와 선택지를 한국어로 옮겼습니다.
+이 패치는 일본어 자막 슬롯을 사용합니다. 음성은 변경하지 않습니다.
+공용 이미지인 저장 선택 제목은 다른 언어에서도 한국어로 표시됩니다.
+
+## 설치
+
+1. 게임을 종료합니다. 기존 패치는 이전 KoreanPatch 폴더의 restore.cmd로 먼저 제거하세요.
+   수동 설치한 GodSoul-Windows_0_P.pak은 게임 폴더 밖으로 옮기세요.
+   게임에 포함된 GodSoul-Windows_1_P.pak은 그대로 두세요.
+2. ZIP을 풀어 KoreanPatch 폴더를 GodSoul.exe 옆에 놓습니다.
+3. KoreanPatch\install.cmd를 실행하고 Y로 확인합니다.
+4. 설정에서 텍스트 언어를 한국어(일본어 슬롯)로 바꾼 뒤 게임을 완전히 종료하고 다시 실행합니다.
+
+## 제거
+
+게임을 종료하고 KoreanPatch\restore.cmd를 실행한 뒤 Y로 확인합니다.
+
+## 참고
+
+설치기는 지원 빌드의 원본 파일을 확인합니다. 게임 업데이트 전에는 패치를 먼저 제거하세요.
+2.06에서 구조가 바뀐 장비 확인창의 소유자 이름과 카미 외전의 일부 CG에는 원문이 남을 수 있습니다.
+후반 장면과 저장 오류 메시지는 파일로 대조했으며 모든 진행 상황을 실기로 확인하지는 못했습니다.
+
+Steam이 실행되지 않을 때 뜨는 경고는 중국어입니다. 1280×720에서는 스트리밍 모드 하단 안내가 일부 잘려 보일 수 있습니다.
+
+SHA-256 `a43bad47d743cae29265ea02bdc3513a9ddad3884b8d2826e4dc499e8df720b6`
